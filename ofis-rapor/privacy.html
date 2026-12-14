@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" data-title-tr="Gizlilik Politikası · Ofis raporu" data-title-en="Privacy Policy · Office report" data-desc-tr="Ofis raporu gizlilik politikası: AdMob rapor verisinin nasıl okunduğu ve nerede tutulduğu." data-desc-en="Office report privacy policy: how AdMob report data is read and where it is kept.">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Office report</title>
+<meta name="description" content="Office report privacy policy: how AdMob report data is read and where it is kept.">
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #150f2c;
+  --violet: #3e2c7a;
+  --panel-edge: #43337f;
+  --text: #f5eefc;
+  --muted: #c9bfe3;
+  --gold: #f4c862;
+  --moon: #9fd8ec;
+  --ink: #1a1233;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--bg); }
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text);
+  background:
+    radial-gradient(ellipse 90% 55% at 50% -8%, #5a3fa8 0%, var(--violet) 32%, rgba(62, 44, 122, 0) 72%),
+    radial-gradient(ellipse 60% 45% at 100% 100%, rgba(196, 74, 150, .22) 0%, rgba(196, 74, 150, 0) 70%),
+    radial-gradient(ellipse 55% 40% at 0% 70%, rgba(110, 190, 220, .10) 0%, rgba(110, 190, 220, 0) 70%),
+    var(--bg);
+  background-attachment: fixed;
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+main { max-width: 760px; margin: 0 auto; padding: 24px 18px 64px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; flex-wrap: wrap; }
+.brand { font-weight: 700; font-size: 20px; color: var(--text); letter-spacing: .01em; }
+.brand small { display: block; font-weight: 600; font-size: 13px; color: var(--muted); }
+.langs a { display: inline-block; color: var(--muted); text-decoration: none; padding: 5px 12px; border: 1px solid var(--panel-edge); border-radius: 999px; font-size: 14px; margin-left: 6px; background: rgba(21, 15, 44, .45); }
+.langs a.on { color: var(--ink); background: var(--gold); border-color: var(--gold); font-weight: 600; }
+article {
+  background: linear-gradient(180deg, rgba(48, 34, 96, .96) 0%, rgba(34, 24, 68, .96) 120px, rgba(34, 24, 68, .96) 100%);
+  border: 1px solid var(--panel-edge);
+  border-radius: 18px;
+  padding: 28px 24px;
+  box-shadow: 0 10px 30px rgba(8, 4, 20, .45), inset 0 1px 0 rgba(244, 200, 98, .14);
+}
+h1 { font-size: 28px; line-height: 1.25; margin: 0 0 6px; }
+h2 { font-size: 19px; margin: 28px 0 8px; color: var(--gold); }
+.date { color: var(--muted); font-size: 14px; margin: 0 0 18px; }
+a { color: var(--gold); overflow-wrap: anywhere; }
+ul { padding-left: 22px; }
+li { margin: 4px 0; }
+li::marker { color: var(--gold); }
+.basis { border-left: 3px solid var(--moon); padding: 2px 0 2px 12px; margin: 10px 0; }
+footer { color: var(--muted); font-size: 13px; text-align: center; margin-top: 26px; }
+body.lang-tr [lang="en"], body.lang-en [lang="tr"] { display: none; }
+@media (max-width: 520px) {
+  body { font-size: 16px; }
+  article { padding: 22px 17px; }
+  h1 { font-size: 25px; }
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="brand"><span lang="tr">Ofis raporu</span><span lang="en">Office report</span><small><span lang="tr">Özel raporlama aracı</span><span lang="en">Private reporting tool</span></small></div>
+  <nav class="langs"><a data-lang="tr" href="?lang=tr">Türkçe</a><a data-lang="en" href="?lang=en">English</a></nav>
+</header>
+
+<article lang="tr">
+<h1>Gizlilik Politikası</h1>
+<p class="date">Son güncelleme: 14 Aralık 2026</p>
+
+<h2>Bu araç nedir</h2>
+<p>Ofis raporu, bu sitenin sahibinin kendi bilgisayarında çalışan özel bir raporlama aracıdır. Herkese açık bir uygulama değildir; indirilemez, başka kişiler tarafından kullanılmaz. Sahibinin kendi oyunlarının reklam gelirini tek bir raporda görmesi için yazılmıştır.</p>
+
+<h2>Hangi veriye erişir</h2>
+<ul>
+<li>Araç, sahibinin Google hesabından yalnızca AdMob rapor verisini okur. İstediği tek izin <code>admob.readonly</code> (salt okuma) iznidir.</li>
+<li>AdMob'da hiçbir ayarı değiştiremez, uygulama ya da reklam birimi açamaz, silemez.</li>
+<li>Reklam göstermez. Gmail, Drive, kişiler gibi başka Google verilerine erişmez.</li>
+</ul>
+
+<h2>Veri nerede tutulur</h2>
+<ul>
+<li>Okunan rapor verisi ve Google'ın verdiği erişim anahtarı yalnızca sahibinin bilgisayarında tutulur. Bir sunucuya gönderilmez.</li>
+<li>Veri kimseyle paylaşılmaz, satılmaz, reklam için ya da raporlama dışında başka bir amaçla kullanılmaz.</li>
+<li>Sahibi yerel dosyaları silerek veriyi ve anahtarı istediği an kaldırabilir.</li>
+</ul>
+
+<h2>Google API Hizmetleri Kullanıcı Verileri Politikası</h2>
+<p class="basis">Ofis raporunun Google API'lerinden aldığı bilgileri kullanımı ve başka bir uygulamaya aktarımı, Sınırlı Kullanım (Limited Use) koşulları dahil, <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> kurallarına uyar.</p>
+
+<h2>İzni geri almak</h2>
+<p>Verilen izin <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> sayfasından her an geri alınabilir. İzin kaldırılınca araç AdMob verisine bir daha erişemez.</p>
+
+<h2>İletişim</h2>
+<p>Sorular için: <a href="mailto:davudbolukbasi@outlook.com">davudbolukbasi@outlook.com</a></p>
+
+<h2>Değişiklikler</h2>
+<p>Bu politika değişirse yeni hâli bu sayfada yeni tarihle yayınlanır.</p>
+</article>
+
+<article lang="en">
+<h1>Privacy Policy</h1>
+<p class="date">Last updated: December 14, 2026</p>
+
+<h2>What this tool is</h2>
+<p>Office report is a private reporting tool that runs on the site owner's own computer. It is not a public app; it cannot be downloaded and is not used by anyone else. It was written so the owner can see ad revenue for their own games in one report.</p>
+
+<h2>What data it accesses</h2>
+<ul>
+<li>The tool reads only AdMob report data from the owner's Google account. The only permission it requests is <code>admob.readonly</code> (read only).</li>
+<li>It cannot change any AdMob setting, and it cannot create or delete apps or ad units.</li>
+<li>It does not show ads. It does not access other Google data such as Gmail, Drive or contacts.</li>
+</ul>
+
+<h2>Where data is kept</h2>
+<ul>
+<li>The report data it reads and the access token issued by Google are stored only on the owner's computer. They are not sent to any server.</li>
+<li>The data is not shared with anyone, not sold, and not used for advertising or for any purpose other than reporting.</li>
+<li>The owner can remove the data and the token at any time by deleting the local files.</li>
+</ul>
+
+<h2>Google API Services User Data Policy</h2>
+<p class="basis">Office report's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Revoking access</h2>
+<p>Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Once access is removed, the tool can no longer read AdMob data.</p>
+
+<h2>Contact</h2>
+<p>Questions: <a href="mailto:davudbolukbasi@outlook.com">davudbolukbasi@outlook.com</a></p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version is published on this page with a new date.</p>
+</article>
+
+<footer>© 2026</footer>
+</main>
+<script>
+// One language at a time: ?lang=tr|en wins, otherwise the browser language decides. Without JavaScript both stay visible.
+(function () {
+  var q = new URLSearchParams(location.search).get("lang");
+  var nav = (navigator.language || "en").toLowerCase();
+  var lang = q !== null ? (q === "tr" ? "tr" : "en") : (nav.indexOf("tr") === 0 ? "tr" : "en");
+  var root = document.documentElement;
+  root.lang = lang;
+  document.body.classList.add("lang-" + lang);
+  var title = root.getAttribute("data-title-" + lang);
+  if (title) document.title = title;
+  var desc = root.getAttribute("data-desc-" + lang);
+  var meta = document.querySelector('meta[name="description"]');
+  if (desc && meta) meta.setAttribute("content", desc);
+  var links = document.querySelectorAll(".langs a");
+  for (var i = 0; i < links.length; i++) {
+    if (links[i].getAttribute("data-lang") === lang) links[i].classList.add("on");
+  }
+})();
+</script>
+</body>
+</html>
