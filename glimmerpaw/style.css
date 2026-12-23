@@ -1,0 +1,73 @@
+/* Glimmerpaw Solitaire legal pages: dark lantern-night gradient, cards, two languages. System fonts only. */
+:root {
+  color-scheme: dark;
+  --bg: #0e0f1d;
+  --deep: #222547;
+  --panel: #1a1c36;
+  --panel-edge: #4d5288;
+  --text: #f4ecdc;
+  --muted: #c3bfd6;
+  --gold: #f2b04a;
+  --gold-soft: rgba(242, 176, 74, .08);
+  --rose: #f5cf86;
+  --moon: #78c2d6;
+  --ink: #12121f;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--bg); }
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text);
+  background:
+    radial-gradient(ellipse 90% 55% at 50% -8%, #4a3f7a 0%, var(--deep) 34%, rgba(34, 37, 71, 0) 74%),
+    radial-gradient(ellipse 60% 45% at 100% 100%, rgba(242, 176, 74, .17) 0%, rgba(242, 176, 74, 0) 70%),
+    radial-gradient(ellipse 55% 40% at 0% 70%, rgba(120, 194, 214, .12) 0%, rgba(120, 194, 214, 0) 70%),
+    var(--bg);
+  background-attachment: fixed;
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+main { max-width: 760px; margin: 0 auto; padding: 24px 18px 64px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; flex-wrap: wrap; }
+.brand { display: inline-flex; flex-direction: column; align-items: flex-start; text-decoration: none; }
+.brand img { display: block; width: 172px; height: auto; }
+.brand .brand-name { display: block; font-size: 26px; font-weight: 800; line-height: 1.15; color: var(--gold); letter-spacing: .01em; }
+.brand small { font-weight: 600; font-size: 13px; color: var(--muted); margin: 2px 0 0 2px; letter-spacing: .02em; }
+.langs a { display: inline-block; color: var(--muted); text-decoration: none; padding: 5px 12px; border: 1px solid var(--panel-edge); border-radius: 999px; font-size: 14px; margin-left: 6px; background: rgba(14, 15, 29, .45); }
+.langs a.on { color: var(--ink); background: var(--gold); border-color: var(--gold); font-weight: 600; }
+article, section.shared {
+  background: linear-gradient(180deg, rgba(44, 42, 82, .96) 0%, rgba(26, 28, 54, .96) 120px, rgba(26, 28, 54, .96) 100%);
+  border: 1px solid var(--panel-edge);
+  border-radius: 18px;
+  padding: 28px 24px;
+  box-shadow: 0 10px 30px rgba(5, 5, 12, .55), inset 0 1px 0 rgba(242, 176, 74, .2);
+}
+section.shared { margin-top: 18px; }
+section.shared > h2:first-child { margin-top: 0; }
+h1 { font-size: 28px; line-height: 1.25; margin: 0 0 6px; color: var(--text); }
+h2 { font-size: 19px; margin: 28px 0 8px; color: var(--gold); }
+h3 { font-size: 17px; margin: 22px 0 6px; color: var(--rose); }
+.date { color: var(--muted); font-size: 14px; margin: 0 0 18px; }
+a { color: var(--gold); overflow-wrap: anywhere; }
+ul { padding-left: 22px; }
+li { margin: 4px 0; }
+li::marker { color: var(--gold); }
+.note { color: var(--muted); font-size: 15px; }
+.basis { border-left: 3px solid var(--moon); padding: 2px 0 2px 12px; margin: 10px 0; }
+.basis strong { color: var(--moon); }
+.callout { border: 1px solid var(--gold); border-radius: 14px; padding: 12px 16px; margin: 12px 0; background: var(--gold-soft); }
+.cards { display: grid; gap: 12px; margin-top: 20px; }
+.cards a { display: block; padding: 15px 17px; border: 1px solid var(--panel-edge); border-radius: 14px; text-decoration: none; color: var(--text); background: var(--gold-soft); }
+.cards a:hover, .cards a:focus-visible { border-color: var(--gold); }
+.cards a strong { color: var(--gold); display: block; }
+.mail { display: inline-block; margin: 6px 0 4px; padding: 10px 16px; border-radius: 12px; background: var(--gold); color: var(--ink); text-decoration: none; font-weight: 700; }
+pre { white-space: pre-wrap; word-break: break-word; font-size: 13px; line-height: 1.5; background: rgba(8, 8, 16, .55); border: 1px solid var(--panel-edge); padding: 14px 15px; border-radius: 10px; color: var(--text); }
+footer { color: var(--muted); font-size: 13px; text-align: center; margin-top: 26px; }
+body.lang-tr [lang="en"], body.lang-en [lang="tr"] { display: none; }
+@media (max-width: 520px) {
+  body { font-size: 16px; }
+  .brand img { width: 150px; }
+  .brand .brand-name { font-size: 23px; }
+  article, section.shared { padding: 22px 17px; }
+  h1 { font-size: 25px; }
+}
